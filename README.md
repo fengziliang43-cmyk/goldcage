@@ -20,12 +20,8 @@
   <a href="#快速部署">快速开始</a> ·
   <a href="docs/architecture.md">技术架构</a> ·
   <a href="#一机多开多个账号">一机多开</a> ·
-  <a href="docs/architecture.md#10-安全模型与已知限制">已知限制</a> ·
-  <a href="https://jidouqie.github.io/goldcage/">项目主页</a>
+  <a href="docs/architecture.md#10-安全模型与已知限制">已知限制</a>
 </p>
-
-> [!IMPORTANT]
-> **本方案免费、源码公开。** 作者 **jidouqie**，欢迎抖音关注 **「吉豆茄」**。
 
 <table>
 <tr>
@@ -83,7 +79,7 @@
 goldcage/
 ├─ compose.yaml                 容器编排（net 透明代理网关 + desktop 桌面）
 ├─ compose.dmi.yaml             DMI 硬件信息伪造覆盖层（按需自动启用）
-├─ LICENSE                      许可证：PolyForm Noncommercial 1.0.0（禁止商用）
+├─ LICENSE                      许可证：PolyForm Noncommercial 1.0.0
 ├─ .env.example                 环境变量模板（复制为 .env 使用）
 ├─ proxy/
 │  ├─ sing-box.json.example     sing-box 透明代理配置模板（复制为 sing-box.json）
@@ -283,29 +279,11 @@ Windows 脚本暂时只管理默认实例，多开请用上面的命令行方式
 
 ## 许可证
 
-Copyright © 2026 [jidouqie](https://github.com/jidouqie)。作者 jidouqie，欢迎抖音关注「吉豆茄」。
-
-镜像里多处写有署名声明（桌面壁纸、桌面说明文件、终端提示、网页客户端顶部、脚本输出）。二次分发时请保留署名。
-
-本项目自己的代码、脚本、配置和文档，按 **[PolyForm Noncommercial License 1.0.0](LICENSE)** 授权（SPDX：`PolyForm-Noncommercial-1.0.0`）。这是"源码公开、禁止商用"的许可证，不属于 OSI 定义的开源许可证。
-
-**允许（免费）：**
-- 个人使用：个人学习、研究、实验、测试、爱好项目、私人娱乐，前提是没有预期的商业用途；
-- 非营利机构使用：慈善组织、教育机构、公共研究机构、公共安全或卫生机构、环保组织、政府机构；
-- 在上述用途范围内复制、修改、二次分发，但必须附上许可证全文（或其网址），并保留 LICENSE 开头以 `Required Notice:` 开头的版权声明行。
-
-**不允许：**
-- 任何商业用途。例如：公司或个人用它开展业务、拿它做付费服务或付费产品、把它或修改版出售或打包出售。公司内部用于业务也算商业用途。
-
-需要商用授权，请先通过 GitHub 联系作者 [jidouqie](https://github.com/jidouqie)。以上只是通俗说明，一切以 [LICENSE](LICENSE) 原文为准。
-
-### 形象素材
-
-`docs/assets/` 里的图片是「Claude 大小姐 · 金丝笼」形象，由 jidouqie 用 AI 生成，形象基于 B 站画师 ZipZipPipe 的「Claude娘」二创。这些图片不包含在上面的代码许可证里。
+本仓库是 [jidouqie/goldcage](https://github.com/jidouqie/goldcage) 的修改版，沿用原项目的 [PolyForm Noncommercial License 1.0.0](LICENSE)，仅限非商业用途。版权声明见 [LICENSE](LICENSE)，图片来源见 [docs/assets/README.md](docs/assets/README.md)。
 
 ### 第三方软件
 
-本仓库只包含 GoldCage 自己的脚本、配置和文档，不包含任何第三方程序。构建镜像时，会从各自的官方来源下载并安装下列软件。它们各自遵循自己的许可证或服务条款，不受本项目许可证约束，也不因本项目而获得额外授权：
+本仓库只包含 GoldCage 的脚本、配置和文档，不包含任何第三方程序。构建镜像时，会从各自的官方来源下载并安装下列软件。它们各自遵循自己的许可证或服务条款，不受本项目许可证约束，也不因本项目而获得额外授权：
 - LinuxServer.io 的 `webtop` 底座镜像，以及其中的 Selkies、XFCE、Debian 软件包；
 - `ghcr.io/sagernet/sing-box`；
 - Claude 桌面版、Claude Code（Anthropic）和 Claude in Chrome 插件；
