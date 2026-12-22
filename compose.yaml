@@ -50,8 +50,8 @@ services:
     environment:
       PUID: "1000"
       PGID: "1000"
-      # 固定为美国洛杉矶时间、地区、语言，禁止变动
-      TZ: America/Los_Angeles
+      # 使用当前实例的时区，未配置时沿用洛杉矶时间
+      TZ: ${BOX_TZ:-America/Los_Angeles}
       LANG: en_US.UTF-8
       LC_ALL: en_US.UTF-8
       LANGUAGE: en_US:en
